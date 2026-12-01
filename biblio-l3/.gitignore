@@ -38,4 +38,4 @@ build/
 ### Mac OS ###
 .DS_Store
 
-src/main/ressources/db.properties
+src/main/resources/db.properties
